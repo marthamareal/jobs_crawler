@@ -6,7 +6,14 @@
 import scrapy
 
 
-class ScrapyJobsItem(scrapy.Item):
-    # define the fields for your item here like:
-    # name = scrapy.Field()
-    pass
+class RemoteokJobsItem(scrapy.Item):
+    # Job details
+    job_title = scrapy.Field()
+    company_name = scrapy.Field()
+    job_description = scrapy.Field()
+    salary_range = scrapy.Field()
+    location = scrapy.Field()
+    tags = scrapy.Field()
+    company_logo = scrapy.Field()
+    posting_date = scrapy.Field()
+    application_link = scrapy.Field()
